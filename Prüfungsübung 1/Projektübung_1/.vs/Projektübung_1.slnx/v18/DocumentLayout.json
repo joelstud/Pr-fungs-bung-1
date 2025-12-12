@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\temp\\Joel-BZT\\Pr\u00FCfungs\u00FCbung1\\Pr-fungs-bung-1\\Pr\u00FCfungs\u00FCbung 1\\Projekt\u00FCbung_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{650A6C33-E218-4DD5-B54D-301FC1CC57CA}|Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1.csproj|c:\\temp\\joel-bzt\\pr\u00FCfungs\u00FCbung1\\pr-fungs-bung-1\\pr\u00FCfungs\u00FCbung 1\\projekt\u00FCbung_1\\projekt\u00FCbung_1\\projekt\u00FCbung_1\\components\\pages\\kleidung.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{650A6C33-E218-4DD5-B54D-301FC1CC57CA}|Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1.csproj|solutionrelative:projekt\u00FCbung_1\\projekt\u00FCbung_1\\components\\pages\\kleidung.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650A6C33-E218-4DD5-B54D-301FC1CC57CA}|Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1.csproj|c:\\temp\\joel-bzt\\pr\u00FCfungs\u00FCbung1\\pr-fungs-bung-1\\pr\u00FCfungs\u00FCbung 1\\projekt\u00FCbung_1\\projekt\u00FCbung_1\\projekt\u00FCbung_1\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{650A6C33-E218-4DD5-B54D-301FC1CC57CA}|Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1.csproj|solutionrelative:projekt\u00FCbung_1\\projekt\u00FCbung_1\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650A6C33-E218-4DD5-B54D-301FC1CC57CA}|Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1.csproj|c:\\temp\\joel-bzt\\pr\u00FCfungs\u00FCbung1\\pr-fungs-bung-1\\pr\u00FCfungs\u00FCbung 1\\projekt\u00FCbung_1\\projekt\u00FCbung_1\\projekt\u00FCbung_1\\models\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650A6C33-E218-4DD5-B54D-301FC1CC57CA}|Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1.csproj|solutionrelative:projekt\u00FCbung_1\\projekt\u00FCbung_1\\models\\mydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\temp\\Joel-BZT\\Pr\u00FCfungs\u00FCbung1\\Pr-fungs-bung-1\\Pr\u00FCfungs\u00FCbung 1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\temp\\Joel-BZT\\Pr\u00FCfungs\u00FCbung1\\Pr-fungs-bung-1\\Pr\u00FCfungs\u00FCbung 1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T19:35:27.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Kleidung.razor",
+              "DocumentMoniker": "C:\\temp\\Joel-BZT\\Pr\u00FCfungs\u00FCbung1\\Pr-fungs-bung-1\\Pr\u00FCfungs\u00FCbung 1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Components\\Pages\\Kleidung.razor",
+              "RelativeDocumentMoniker": "Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Components\\Pages\\Kleidung.razor",
+              "ToolTip": "C:\\temp\\Joel-BZT\\Pr\u00FCfungs\u00FCbung1\\Pr-fungs-bung-1\\Pr\u00FCfungs\u00FCbung 1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Components\\Pages\\Kleidung.razor",
+              "RelativeToolTip": "Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Components\\Pages\\Kleidung.razor",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAQwGQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T19:21:41.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyDbContext.cs",
+              "DocumentMoniker": "C:\\temp\\Joel-BZT\\Pr\u00FCfungs\u00FCbung1\\Pr-fungs-bung-1\\Pr\u00FCfungs\u00FCbung 1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Models\\MyDbContext.cs",
+              "RelativeDocumentMoniker": "Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Models\\MyDbContext.cs",
+              "ToolTip": "C:\\temp\\Joel-BZT\\Pr\u00FCfungs\u00FCbung1\\Pr-fungs-bung-1\\Pr\u00FCfungs\u00FCbung 1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Models\\MyDbContext.cs",
+              "RelativeToolTip": "Projekt\u00FCbung_1\\Projekt\u00FCbung_1\\Models\\MyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T19:21:10.396Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

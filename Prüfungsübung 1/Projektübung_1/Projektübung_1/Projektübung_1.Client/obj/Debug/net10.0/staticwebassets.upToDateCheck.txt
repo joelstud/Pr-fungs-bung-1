@@ -1,0 +1,4 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+C:\temp\Joel-BZT\Prüfungsübung1\Pr-fungs-bung-1\Prüfungsübung 1\Projektübung_1\Projektübung_1\Projektübung_1.Client\wwwroot\appsettings.Development.json
+C:\temp\Joel-BZT\Prüfungsübung1\Pr-fungs-bung-1\Prüfungsübung 1\Projektübung_1\Projektübung_1\Projektübung_1.Client\wwwroot\appsettings.json

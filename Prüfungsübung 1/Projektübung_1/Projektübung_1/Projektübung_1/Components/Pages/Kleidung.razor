@@ -1,0 +1,151 @@
+﻿@page "/kleidung"
+@using Microsoft.EntityFrameworkCore
+@using KleidungEntity = Projektübung_1.Models.Kleidung
+@using DbContextEntity = Projektübung_1.Models.MyDbContext
+@rendermode InteractiveServer
+
+<h3>Kleidung – CRUD</h3>
+
+<hr />
+
+<h4>@(isEdit ? "Kleidung bearbeiten" : "Neue Kleidung anlegen")</h4>
+
+<div class="mb-2">
+    <input class="form-control" placeholder="Name" @bind="current.Name" />
+</div>
+<div class="mb-2">
+    <input class="form-control" placeholder="Kategorie" @bind="current.Kategorie" />
+</div>
+<div class="mb-2">
+    <input class="form-control" placeholder="Farbe" @bind="current.Farbe" />
+</div>
+<div class="mb-2">
+    <input class="form-control" placeholder="Größe" @bind="current.Groesse" />
+</div>
+<div class="mb-2">
+    <input class="form-control" placeholder="Material" @bind="current.Material" />
+</div>
+<div class="mb-2">
+    <input type="number" step="0.01" class="form-control"
+           placeholder="Preis" @bind="current.Preis" />
+</div>
+<div class="mb-3">
+    <input type="number" class="form-control"
+           placeholder="Lagerbestand" @bind="current.Lagerbestand" />
+</div>
+
+<button class="btn btn-primary me-2" @onclick="Save">
+    @(isEdit ? "Update" : "Insert")
+</button>
+<button class="btn btn-secondary" @onclick="Reset">
+    Abbrechen
+</button>
+
+<hr />
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Kategorie</th>
+            <th>Farbe</th>
+            <th>Größe</th>
+            <th>Preis</th>
+            <th>Lager</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in items)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Kategorie</td>
+                <td>@item.Farbe</td>
+                <td>@item.Groesse</td>
+                <td>@item.Preis</td>
+                <td>@item.Lagerbestand</td>
+                <td>
+                    <button class="btn btn-sm btn-warning me-1"
+                            @onclick="() => Edit(item)">
+                        Edit
+                    </button>
+                    <button class="btn btn-sm btn-danger"
+                            @onclick="() => Delete(item)">
+                        Delete
+                    </button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code
+{
+    // explizit ohne Dependency Injection
+    private DbContextEntity DbContext = new DbContextEntity();
+
+    private List<KleidungEntity> items = new();
+    private KleidungEntity current = new();
+    private bool isEdit;
+
+    protected override void OnInitialized()
+    {
+        Load();
+    }
+
+    private void Load()
+    {
+        items = DbContext.Set<KleidungEntity>()
+                         .AsNoTracking()
+                         .ToList();
+    }
+
+    private void Save()
+    {
+        if (isEdit)
+        {
+            DbContext.Set<KleidungEntity>().Update(current);
+        }
+        else
+        {
+            current.Erstellungsdatum = DateTime.Now;
+            DbContext.Set<KleidungEntity>().Add(current);
+        }
+
+        DbContext.SaveChanges();
+        Reset();
+        Load();
+    }
+
+    private void Edit(KleidungEntity item)
+    {
+        current = new KleidungEntity
+        {
+            KleidungId = item.KleidungId,
+            Name = item.Name,
+            Kategorie = item.Kategorie,
+            Farbe = item.Farbe,
+            Groesse = item.Groesse,
+            Material = item.Material,
+            Preis = item.Preis,
+            Lagerbestand = item.Lagerbestand,
+            Erstellungsdatum = item.Erstellungsdatum
+        };
+
+        isEdit = true;
+    }
+
+    private void Delete(KleidungEntity item)
+    {
+        DbContext.Set<KleidungEntity>().Remove(item);
+        DbContext.SaveChanges();
+        Load();
+    }
+
+    private void Reset()
+    {
+        current = new KleidungEntity();
+        isEdit = false;
+    }
+}
